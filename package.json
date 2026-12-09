@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "rust261208": "cargo run --manifest-path rust261208-hao-hoc-rust/Cargo.toml"
+  }
+}
