@@ -27,6 +27,8 @@ Tại thư mục gốc, dùng Bun để mở menu:
 bun run rust261208
 ```
 
+Để chạy các bài trước, dùng `bun run rust261129`, `bun run rust261201`, `bun run rust261202` hoặc `bun run rust261204`.
+
 Hoặc chạy trực tiếp bằng Cargo:
 
 ```sh
