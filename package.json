@@ -5,6 +5,7 @@
     "rust261201": "cargo run --manifest-path rust261201-hao-hoc-rust/Cargo.toml",
     "rust261202": "cargo run --manifest-path rust261202-hao-hoc-rust/Cargo.toml",
     "rust261204": "cargo run --manifest-path rust261204-hao-hoc-rust/Cargo.toml",
-    "rust261208": "cargo run --manifest-path rust261208-hao-hoc-rust/Cargo.toml"
+    "rust261208": "cargo run --manifest-path rust261208-hao-hoc-rust/Cargo.toml",
+    "rust261210": "cargo run --manifest-path rust261210-hao-hoc-rust/Cargo.toml"
   }
 }
