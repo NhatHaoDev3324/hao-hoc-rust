@@ -1,0 +1,6 @@
+[package]
+name = "rust261212-enum-optionEnum-match"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
